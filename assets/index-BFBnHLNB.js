@@ -64758,7 +64758,7 @@ const z1e = Dd`
       },
     },
     contracts: {
-      ensRegistry: { address: "0x62EBB84599D491D0e63A2c591B2f89aa0029390E" },
+      ensRegistry: { address: "0xcomingsoon" },
       ensUniversalResolver: {
         address: "0xce01f8eee7E479C928F8919abD53E553a36CeF67",
         blockCreated: 19258213,
@@ -75000,9 +75000,9 @@ ZL(C_);
 const gd = [
   { text: "Roadmap", link: "/#roadmap" },
   { text: "Tokenomics", link: "/#tokenomics" },
-  { text: "Dexscreener", link: "https://dexscreener.com/ethereum/0x62EBB84599D491D0e63A2c591B2f89aa0029390E" },
-  { text: "Dextools", link: "https://www.dextools.io/app/en/ether/pair-explorer/0x62EBB84599D491D0e63A2c591B2f89aa0029390E" },
-  { text: "Buy Now", link: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0x62EBB84599D491D0e63A2c591B2f89aa0029390E" },
+  { text: "Dexscreener", link: "https://dexscreener.com/ethereum/0xcomingsoon" },
+  { text: "Dextools", link: "https://www.dextools.io/app/en/ether/pair-explorer/0xcomingsoon" },
+  { text: "Buy Now", link: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0xcomingsoon" },
 ];
 function sve() {
   const [t, e] = N.useState(!1),
@@ -75754,7 +75754,7 @@ const QL = Ki(
       type: "event",
     },
   ],
-  BC = "0x62EBB84599D491D0e63A2c591B2f89aa0029390E",
+  BC = "0xcomingsoon",
   Id = "0x5584197Ce066aAbc11919aCe52B6DF5948b1e930",
   n8 = "0xdAC17F958D2ee523a2206206994597C13D831ec7",
   r8 = "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48";
@@ -77339,7 +77339,7 @@ function Ave() {
                         mb: 3,
                         children: [
                           O.jsx(ds, {
-                            to: "https://t.me/thelittlepepe_community",
+                            to: "https://t.me/lilpepegroup",
                             target: "_blank",
                             style: { textDecoration: "none" },
                             children: O.jsx(XL, {
@@ -77347,7 +77347,7 @@ function Ave() {
                             }),
                           }),
                           O.jsx(ds, {
-                            to: "https://x.com/thelilpepe",
+                            to: "https://x.com/lilpepereal",
                             target: "_blank",
                             style: { textDecoration: "none" },
                             children: O.jsx(QL, {
@@ -77362,7 +77362,7 @@ function Ave() {
                         gap: 3,
                         children: [
                           O.jsx(ha, {
-                            href: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0x62EBB84599D491D0e63A2c591B2f89aa0029390E",
+                            href: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0xcomingsoon",
                             target: "_blank",
                             sx: {
                               color: "#000",
@@ -77386,7 +77386,7 @@ function Ave() {
                             children: "Buy Now",
                           }),
                           O.jsx(ha, {
-                            href: "https://www.dextools.io/app/en/ether/pair-explorer/0x62EBB84599D491D0e63A2c591B2f89aa0029390E",
+                            href: "https://www.dextools.io/app/en/ether/pair-explorer/0xcomingsoon",
                             target: "_blank",
                             sx: {
                               color: "#000",
@@ -78280,12 +78280,12 @@ function cbe() {
       {
         icon: O.jsx(XL, {}),
         label: "TELEGRAM",
-        link: "https://t.me/thelittlepepe_community",
+        link: "https://t.me/lilpepegroup",
       },
       {
         icon: O.jsx(QL, {}),
         label: "TWITTER",
-        link: "https://x.com/thelilpepe",
+        link: "https://x.com/lilpepereal",
       },
     ];
   return O.jsx("div", {

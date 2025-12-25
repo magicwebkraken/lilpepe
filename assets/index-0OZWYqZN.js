@@ -1832,7 +1832,7 @@ function yn() {
               return [
                 "bytes32",
                 h == null
-                  ? "0x62EBB84599D491D0e63A2c591B2f89aa0029390E"
+                  ? "0xcomingsoon"
                   : t.keccak(this.encodeData(d, h, o, l)),
               ];
             if (h === void 0)
