@@ -64758,7 +64758,7 @@ const z1e = Dd`
       },
     },
     contracts: {
-      ensRegistry: { address: "0xcomingsoon" },
+      ensRegistry: { address: "0x673Af2659f45CC5b168EA7df84f85BC95472d8fa" },
       ensUniversalResolver: {
         address: "0xce01f8eee7E479C928F8919abD53E553a36CeF67",
         blockCreated: 19258213,
@@ -75000,9 +75000,9 @@ ZL(C_);
 const gd = [
   { text: "Roadmap", link: "/#roadmap" },
   { text: "Tokenomics", link: "/#tokenomics" },
-  { text: "Dexscreener", link: "https://dexscreener.com/ethereum/0xcomingsoon" },
-  { text: "Dextools", link: "https://www.dextools.io/app/en/ether/pair-explorer/0xcomingsoon" },
-  { text: "Buy Now", link: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0xcomingsoon" },
+  { text: "Dexscreener", link: "https://dexscreener.com/ethereum/0x673Af2659f45CC5b168EA7df84f85BC95472d8fa" },
+  { text: "Dextools", link: "https://www.dextools.io/app/en/ether/pair-explorer/0x673Af2659f45CC5b168EA7df84f85BC95472d8fa" },
+  { text: "Buy Now", link: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0x673Af2659f45CC5b168EA7df84f85BC95472d8fa" },
 ];
 function sve() {
   const [t, e] = N.useState(!1),
@@ -75754,7 +75754,7 @@ const QL = Ki(
       type: "event",
     },
   ],
-  BC = "0xcomingsoon",
+  BC = "0x673Af2659f45CC5b168EA7df84f85BC95472d8fa",
   Id = "0x5584197Ce066aAbc11919aCe52B6DF5948b1e930",
   n8 = "0xdAC17F958D2ee523a2206206994597C13D831ec7",
   r8 = "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48";
@@ -77362,7 +77362,7 @@ function Ave() {
                         gap: 3,
                         children: [
                           O.jsx(ha, {
-                            href: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0xcomingsoon",
+                            href: "https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=0x673Af2659f45CC5b168EA7df84f85BC95472d8fa",
                             target: "_blank",
                             sx: {
                               color: "#000",
@@ -77386,7 +77386,7 @@ function Ave() {
                             children: "Buy Now",
                           }),
                           O.jsx(ha, {
-                            href: "https://www.dextools.io/app/en/ether/pair-explorer/0xcomingsoon",
+                            href: "https://www.dextools.io/app/en/ether/pair-explorer/0x673Af2659f45CC5b168EA7df84f85BC95472d8fa",
                             target: "_blank",
                             sx: {
                               color: "#000",
